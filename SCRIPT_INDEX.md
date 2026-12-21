@@ -16,23 +16,17 @@ The sections follow the analysis modules. Numbers within a module indicate the o
 
 ## [01  Genotype quality control](01_sequencing_and_qc/README.md)
 
-### 01  Variant preparation
+### 01  Common-variant QC
 
-- [01_extract_snps_by_batch.sh](01_sequencing_and_qc/01_variant_preparation/01_extract_snps_by_batch.sh)
-- [02_identify_indels_by_set_difference.sh](01_sequencing_and_qc/01_variant_preparation/02_identify_indels_by_set_difference.sh)
-- [03_merge_genotype_batches_by_variant_type.sh](01_sequencing_and_qc/01_variant_preparation/03_merge_genotype_batches_by_variant_type.sh)
+- [01_filter_maf_missingness_and_merge.sh](01_sequencing_and_qc/01_common_variant_qc/01_filter_maf_missingness_and_merge.sh)
+- [02_exclude_flagged_and_low_call_rate_samples.sh](01_sequencing_and_qc/01_common_variant_qc/02_exclude_flagged_and_low_call_rate_samples.sh)
+- [03_filter_heterozygosity_outliers.sh](01_sequencing_and_qc/01_common_variant_qc/03_filter_heterozygosity_outliers.sh)
 
-### 02  Common-variant QC
+### 02  Relatedness
 
-- [01_filter_maf_missingness_and_merge.sh](01_sequencing_and_qc/02_common_variant_qc/01_filter_maf_missingness_and_merge.sh)
-- [02_exclude_flagged_and_low_call_rate_samples.sh](01_sequencing_and_qc/02_common_variant_qc/02_exclude_flagged_and_low_call_rate_samples.sh)
-- [03_filter_heterozygosity_outliers.sh](01_sequencing_and_qc/02_common_variant_qc/03_filter_heterozygosity_outliers.sh)
-
-### 03  Relatedness
-
-- [01_prune_markers_and_estimate_ibd.sh](01_sequencing_and_qc/03_relatedness/01_prune_markers_and_estimate_ibd.sh)
-- [02_select_related_samples_for_removal.sh](01_sequencing_and_qc/03_relatedness/02_select_related_samples_for_removal.sh)
-- [03_remove_related_samples_and_filter_hwe.sh](01_sequencing_and_qc/03_relatedness/03_remove_related_samples_and_filter_hwe.sh)
+- [01_prune_markers_and_estimate_ibd.sh](01_sequencing_and_qc/02_relatedness/01_prune_markers_and_estimate_ibd.sh)
+- [02_select_related_samples_for_removal.sh](01_sequencing_and_qc/02_relatedness/02_select_related_samples_for_removal.sh)
+- [03_remove_related_samples_and_filter_hwe.sh](01_sequencing_and_qc/02_relatedness/03_remove_related_samples_and_filter_hwe.sh)
 
 ## [02  Variant annotation](02_variant_annotation/README.md)
 

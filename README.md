@@ -14,7 +14,7 @@ The study uses whole-genome sequencing and linked phenotypes from the China Heal
 | 4 · Common variants | [Heritability](05_heritability/), [GWAS](06_common_variant_gwas/) and [cross-trait analysis](07_cross_trait_analysis/) | [Heritability, association signals, gene overlap and the ABO locus](11_main_figures/figure_04/) |
 | 5 · Rare variants | [Gene-based tests](09_rare_variant_analysis/) and [regional carrier frequencies](10_regional_analysis/03_carrier_rates/) | [Gene associations, burden estimates and carrier frequencies](11_main_figures/figure_05/) |
 
-For upstream processing, see [variant calling and recalibration](00_variant_calling/) and [genotype quality control](01_sequencing_and_qc/). The [script index](SCRIPT_INDEX.md) lists every script, including [demographic inference](04_genetic_diversity/02_msmc2/), [supplementary plots](12_supplementary_figures/) and [source data preparation](13_source_data/).
+The [variant calling and recalibration](00_variant_calling/) and [genotype quality control](01_sequencing_and_qc/) modules have separate entry points. Common-variant QC starts with prepared SNP and indel panels. The upstream PLINK preparation commands are in a separate supplement. The [script index](SCRIPT_INDEX.md) lists every script, including [demographic inference](04_genetic_diversity/02_msmc2/), [supplementary plots](12_supplementary_figures/) and [source data preparation](13_source_data/).
 
 ## Using the scripts
 
